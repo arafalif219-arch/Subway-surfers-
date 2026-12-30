@@ -1,0 +1,8 @@
+{
+  "name": "Remix Subway Cat Runner",
+  "description": "An exciting 3D subway endless runner game featuring a cat runner, police chase, custom characters, trains, and smooth swipe touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
